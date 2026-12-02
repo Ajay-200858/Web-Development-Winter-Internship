@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal web development portfolio of Ajay S showcasing skills, projects, and contact details.">
+  <title>Ajay S | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header Section: Profile image, name, and tagline -->
+  <header>
+    <img src="images/profile.svg" alt="Placeholder profile portrait for Ajay S" width="120" height="120">
+    <h1>Ajay S</h1>
+    <p>Web Development Intern | Aspiring Full-Stack Developer</p>
+    <button id="themeToggle" class="btn" type="button">Dark Mode</button>
+  </header>
+
+  <!-- Navigation Section: Internal links to page sections -->
+  <nav aria-label="Primary Navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am <strong>Ajay S</strong>, a passionate learner currently participating in a
+        <em>Web Development Winter Internship</em>. I enjoy building clean, accessible web pages
+        from the ground up using semantic markup.
+      </p>
+      <p>
+        My goal is to master core web technologies—starting with <strong>HTML5</strong> and progressing
+        toward <em>responsive design and interactive applications</em>—while collaborating effectively
+        with modern version control workflows.
+      </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Git and GitHub</li>
+        <li>VS Code</li>
+      </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="cards">
+        <article class="card">
+          <img src="images/project1.svg" alt="Preview graphic for Personal Portfolio project" width="300" height="180">
+          <h3>Personal Portfolio</h3>
+          <p>A clean, semantic HTML5 portfolio website highlighting my background, technical skills, and internship work.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/project2.svg" alt="Preview graphic for To-Do List App project" width="300" height="180">
+          <h3>To-Do List App</h3>
+          <p>A task management web application designed to organize daily goals, track progress, and stay productive.</p>
+        </article>
+
+        <article class="card">
+          <img src="images/project3.svg" alt="Preview graphic for Recipe Page project" width="300" height="180">
+          <h3>Recipe Page</h3>
+          <p>A structured recipe showcase featuring ingredient lists, step-by-step preparation instructions, and serving tips.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form id="contactForm" action="#" method="post" novalidate>
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p id="emailError" class="error-message"></p>
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="35" required></textarea>
+        </p>
+        <p>
+          <button type="submit" class="btn">Send Message</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2026 Ajay S. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" type="button">Back to Top</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
